@@ -14,3 +14,5 @@ The customer has given permission to publish the source code of this site on Git
 
 # Скриншот (Screenshot)
 ![гит](https://github.com/user-attachments/assets/efd889ef-9239-4cbe-90fe-8ef2a8c3936e)
+
+<div align="center"><img width="148" height="34" alt="logo" src="https://github.com/user-attachments/assets/1ecfceb6-0999-4955-b38c-b66cd067c2c3" /></div>
